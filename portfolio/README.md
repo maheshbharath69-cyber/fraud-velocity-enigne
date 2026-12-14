@@ -10,6 +10,10 @@ Open `index.html` in a browser, or serve this folder with any static file server
 
 The workflow in `.github/workflows/deploy-portfolio.yml` publishes the `portfolio/` directory. In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**. Pushes to the configured branch then trigger deployment.
 
+## Deployment status
+
+The GitHub Actions workflow enables GitHub Pages and publishes this folder from the selected branch.
+
 ## Included
 
 - Responsive portfolio with sections for profile, project case studies, experience, skills, education and contact.
